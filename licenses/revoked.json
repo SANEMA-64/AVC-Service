@@ -1,12 +1,6 @@
 {
     "format": 1,
-    "issuedAt": "2026-11-20T13:18:10Z",
+    "issuedAt": "2026-11-20T13:25:39Z",
     "licenses": [
-        {
-            "licenseId": "8a369ef5-a7c3-4dea-adec-31a689babf2d",
-            "message": "Тест",
-            "reason": "unpaid",
-            "revokedAt": "2026-11-20"
-        }
     ]
 }
