@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "version": 1,
+    "version": 2,
     "phone": "+7 (8452) 58-41-55",
     "links": [
         {
@@ -739,7 +739,7 @@
                 ]
             ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomnaya-apparatura/geoakustika",
-            "image": ""
+            "image": "mid-1m-gak.png"
         },
         {
             "id": "kvs-a",

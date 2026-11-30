@@ -2,11 +2,11 @@
     "signatures": [
         {
             "keyId": "AGIS-MAIN",
-            "signature": "35D9L1RXUpaJ2wf9TPbq0sFwy/k6Zse4uLUpfxxGRNOleCHD8rZx+S6gqjSAoApBB7tGz30DcajbZEJoZHroBg=="
+            "signature": "MQQYTwW5wGMAXqa4OU0naLCmYKoK3gGLL23xPr8XeRUSAhtaglimWLSPLd48nXwIbZ50k/+TPF7zwzhih2bRDg=="
         },
         {
             "keyId": "AGIS-RESERVE",
-            "signature": "uu+7tko5Et/VM80dC50j21UHhHyU3//JQq+r+K+Wsr8L7pguRzQZ26hJhSHxjCj7QvITJoKW7iCXQHAP2iQyBw=="
+            "signature": "ivULPFeSJQfZnPBsu539/cd5k87lzo2wCw+2Vq/6rT8JJNk41RLMm5BhnB5jTLdFcw3bQqlOTs+iy7snVdfBAw=="
         }
     ]
 }

@@ -1,5 +1,189 @@
 {
     "format": 1,
     "modules": [
-    ]
+        {
+            "changes": [
+                "Исправлены ошибки"
+            ],
+            "files": [
+                {
+                    "file": "modules/Drivers/Developer/2.0.0/Developer.dll",
+                    "path": "plugins/devices/Developer.dll",
+                    "sha256": "e46b852f70ddfe4918805311f1c4c5185496a74112946bd73308edfca64e3739",
+                    "size": 10255360
+                }
+            ],
+            "id": "Developer",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "Developer",
+            "releaseDate": "2026-11-30",
+            "type": "driver",
+            "version": "2.0.0"
+        },
+        {
+            "changes": [
+                "Исправлены ошибки"
+            ],
+            "files": [
+                {
+                    "file": "modules/Drivers/TestGraph/2.0.0/TestGraph.dll",
+                    "path": "plugins/devices/TestGraph.dll",
+                    "sha256": "7f5e4ba37407249568d2c98b59d2b214efd9eefc567cb38ba0b9247900760818",
+                    "size": 10393600
+                }
+            ],
+            "id": "TestGraph",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "TestGraph",
+            "releaseDate": "2026-11-30",
+            "type": "driver",
+            "version": "2.0.0"
+        },
+        {
+            "changes": [
+                "Исправлены ошибки"
+            ],
+            "files": [
+                {
+                    "file": "modules/Drivers/MID_1M/2.0.0/MID_1M.dll",
+                    "path": "plugins/devices/MID_1M.dll",
+                    "sha256": "5fc66b4efeeaea4018de94f53f2bbe9df054da495203bea53bedaf57fe7331fa",
+                    "size": 6153728
+                }
+            ],
+            "id": "MID_1M",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "Драйвер MID-1M",
+            "releaseDate": "2026-11-30",
+            "type": "driver",
+            "version": "2.0.0"
+        },
+        {
+            "changes": [
+                "Улучшен модуль работы с файлами LAS"
+            ],
+            "files": [
+                {
+                    "file": "modules/Files/FileLAS/2.0.0/FileLAS.dll",
+                    "path": "plugins/file_formats/FileLAS.dll",
+                    "sha256": "92bd979b69d9efdd68ca65659979f7cf4a0a039a13fcebea1b9515c6dc959e0d",
+                    "size": 1281024
+                }
+            ],
+            "id": "LAS",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "Формат LAS",
+            "releaseDate": "2026-11-30",
+            "type": "fileFormat",
+            "version": "2.0.0"
+        },
+        {
+            "changes": [
+                "Улучшен модуль привязки данных по глубине"
+            ],
+            "files": [
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/DepthTie.dll",
+                    "path": "plugins/extensions/DepthTie.dll",
+                    "sha256": "f512410264a129e58a88fad59847441ec658ff47c845f31b33a493e8fa6d6230",
+                    "size": 1285120
+                }
+            ],
+            "id": "DepthTie",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "Привязка по глубине",
+            "releaseDate": "2026-11-30",
+            "type": "extension",
+            "version": "2.0.0"
+        },
+        {
+            "changes": [
+                "Улучшен модуль калибровки"
+            ],
+            "files": [
+                {
+                    "file": "modules/Calibrations/Accelerometer/2.0.0/Accelerometer.dll",
+                    "path": "plugins/calibrations/Accelerometer.dll",
+                    "sha256": "808b69ca1a7624a26c69f74d0f863e30b3932a4ef8fa2f9bd601db38b5f9bef4",
+                    "size": 882176
+                }
+            ],
+            "id": "Accelerometer",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "Калибровка акселерометра",
+            "releaseDate": "2026-11-30",
+            "type": "calibration",
+            "version": "2.0.0"
+        },
+        {
+            "changes": [
+                "Улучшен модуль калибровки"
+            ],
+            "files": [
+                {
+                    "file": "modules/Calibrations/ExternalTemperature/2.0.0/ExternalTemperature.dll",
+                    "path": "plugins/calibrations/ExternalTemperature.dll",
+                    "sha256": "ac9f06f6d7d96d9569253eb1bdf3e8b4613e9fd1eda8aaed31766cc3ec6385b1",
+                    "size": 845312
+                }
+            ],
+            "id": "ExternalTemperature",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "Калибровка внешней температуры",
+            "releaseDate": "2026-11-30",
+            "type": "calibration",
+            "version": "2.0.0"
+        },
+        {
+            "changes": [
+                "Улучшен модуль калибровки"
+            ],
+            "files": [
+                {
+                    "file": "modules/Calibrations/GammaRay/2.0.0/GammaRay.dll",
+                    "path": "plugins/calibrations/GammaRay.dll",
+                    "sha256": "4ffa7bd957b24525bd7a0e78bf43346f388aa268080efacb977f0c9ae0aa214b",
+                    "size": 816640
+                }
+            ],
+            "id": "GammaRay",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "Калибровка ГК",
+            "releaseDate": "2026-11-30",
+            "type": "calibration",
+            "version": "2.0.0"
+        },
+        {
+            "changes": [
+                "Улучшен модуль калибровки"
+            ],
+            "files": [
+                {
+                    "file": "modules/Calibrations/Pressure/2.0.0/Pressure.dll",
+                    "path": "plugins/calibrations/Pressure.dll",
+                    "sha256": "738d616afcb3d5d243b72a8213c40fc41773f4f88f70895b7e2a72cd9764b569",
+                    "size": 988160
+                }
+            ],
+            "id": "Pressure",
+            "minProgramVersion": "26.0.0-beta2",
+            "name": "Калибровка давления",
+            "releaseDate": "2026-11-30",
+            "type": "calibration",
+            "version": "2.0.0"
+        }
+    ],
+    "program": {
+        "changes": [
+            "Добавлены новые возможности обработки данных",
+            "Другие улучшения"
+        ],
+        "installer": {
+            "sha256": "7db0f9a2c07838c7df5b155e11fdcdcb448f126315f4377fe19f62cfe55ed34b",
+            "size": 93874122,
+            "url": "https://github.com/SANEMA-64/AVC-Service/releases/download/v26.0.0-beta2/setup_AGIS_View_Complex_v26.0.0-beta2.exe"
+        },
+        "releaseDate": "2026-11-30",
+        "version": "26.0.0-beta2"
+    }
 }
