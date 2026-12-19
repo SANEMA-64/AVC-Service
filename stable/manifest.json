@@ -32,7 +32,7 @@
                     "size": 9576448
                 }
             ],
-            "id": "MBTT_4",
+            "id": "MBTT-4",
             "minProgramVersion": "26.0.0",
             "name": "Драйвер МБТТ-4",
             "releaseDate": "2026-12-19",
@@ -51,7 +51,7 @@
                     "size": 13221888
                 }
             ],
-            "id": "MID_1M",
+            "id": "MID-1M",
             "minProgramVersion": "26.0.0",
             "name": "Драйвер MID-1M",
             "releaseDate": "2026-12-19",
@@ -70,7 +70,7 @@
                     "size": 13522944
                 }
             ],
-            "id": "MID_2M",
+            "id": "MID-2M",
             "minProgramVersion": "26.0.0",
             "name": "Драйвер MID-2M",
             "releaseDate": "2026-12-19",
