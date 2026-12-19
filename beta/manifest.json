@@ -87,6 +87,78 @@
                     "path": "plugins/extensions/DepthTie.dll",
                     "sha256": "f512410264a129e58a88fad59847441ec658ff47c845f31b33a493e8fa6d6230",
                     "size": 1285120
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/000_SKK-Tehno-310.js",
+                    "path": "plugins/extensions/depth_converters/000_SKK-Tehno-310.js",
+                    "sha256": "f460d9fe7cbe81166e5cac190d7fcfaebc6d231df02531d88ef6d68f2691893a",
+                    "size": 2842
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/Alend.js",
+                    "path": "plugins/extensions/depth_converters/Alend.js",
+                    "sha256": "197784bf9752789d171dcaefe860579fa06ad668e9a24c01cfdccaf4aa43f9e9",
+                    "size": 5058
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/Astrachan_MID_1M_Depth.js",
+                    "path": "plugins/extensions/depth_converters/Astrachan_MID_1M_Depth.js",
+                    "sha256": "bd6ad3f3a11d4bfaa795b33a6b46beaa6db3256c0ebace84e837412c27fdd2e6",
+                    "size": 3730
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/Belarus_Depth_ID1.js",
+                    "path": "plugins/extensions/depth_converters/Belarus_Depth_ID1.js",
+                    "sha256": "23c35ba86929281da08881c0574e730974402fbb44f2125799e06b19c3be223a",
+                    "size": 2332
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/CKK-Tehno-305.js",
+                    "path": "plugins/extensions/depth_converters/CKK-Tehno-305.js",
+                    "sha256": "cd355e5ef2d5eaff08fc0e037a15432383d53261c0b38641d99851eef1cb6a03",
+                    "size": 2701
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/CPC-7.js",
+                    "path": "plugins/extensions/depth_converters/CPC-7.js",
+                    "sha256": "0978ad2a536d09e2c9b2beee614ae0abac43308a8473df9a0245b9d5b958c153",
+                    "size": 3366
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/MID-2M-AD_TimeDepth.js",
+                    "path": "plugins/extensions/depth_converters/MID-2M-AD_TimeDepth.js",
+                    "sha256": "030d6633a254b48feed5777f2d2ab7995e655b668227b8e4b91b1d9b8f327b87",
+                    "size": 4792
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/Oman_for_gst.js",
+                    "path": "plugins/extensions/depth_converters/Oman_for_gst.js",
+                    "sha256": "9fb1b291a1fd513b5d0671d6bc56dbb9fa4aa12e0231a75df63fde433bdcad7e",
+                    "size": 2826
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/Oman_OB76.js",
+                    "path": "plugins/extensions/depth_converters/Oman_OB76.js",
+                    "sha256": "5a3b01e43e7f62863baa83c670e2af48d60b3451e04ce37448f086035a727d71",
+                    "size": 2740
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/Oman.js",
+                    "path": "plugins/extensions/depth_converters/Oman.js",
+                    "sha256": "29270c49c06f88779b9fe5344b8d756c9689494da328219aeeb3c5c1abebf05a",
+                    "size": 2003
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/Simple_gst.js",
+                    "path": "plugins/extensions/depth_converters/Simple_gst.js",
+                    "sha256": "9714aa381ed65b2adf03afc6011d2fcc90db8a358870b2bac9221c9a2c4dc4a5",
+                    "size": 3049
+                },
+                {
+                    "file": "modules/Extensions/DepthTie/2.0.0/depth_converters/SKK-Tehno-310.js",
+                    "path": "plugins/extensions/depth_converters/SKK-Tehno-310.js",
+                    "sha256": "fc37363f3b84c43b949f7c5eb92a0d3236cd58cba4e6d0a0c1e80df13bf9f607",
+                    "size": 2802
                 }
             ],
             "id": "DepthTie",

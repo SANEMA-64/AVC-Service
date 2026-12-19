@@ -1,6 +1,6 @@
 {
     "format": 1,
-    "version": 2,
+    "version": 5,
     "phone": "+7 (8452) 58-41-55",
     "links": [
         {
@@ -16,31 +16,42 @@
         {
             "id": "cable",
             "title": "Кабельная",
-            "tag": "Кабельный"
+            "titleEn": "Wireline",
+            "tag": "Кабельный",
+            "tagEn": "Wireline"
         },
         {
             "id": "autonomousCable",
             "title": "Автономно-кабельная",
-            "tag": "Авт.-кабельный"
+            "titleEn": "Autonomous / wireline",
+            "tag": "Авт.-кабельный",
+            "tagEn": "Auto-wireline"
         },
         {
             "id": "autonomous",
             "title": "Автономная",
-            "tag": "Автономный"
+            "titleEn": "Autonomous",
+            "tag": "Автономный",
+            "tagEn": "Autonomous"
         },
         {
             "id": "surface",
             "title": "Наземная и устьевая",
-            "tag": "Наземный"
+            "titleEn": "Surface and wellhead",
+            "tag": "Наземный",
+            "tagEn": "Surface"
         }
     ],
     "devices": [
         {
             "id": "agis-b-38ak",
             "name": "АГИС-Б-38АК",
+            "nameEn": "AGIS-B-38AK",
             "subtitle": "Модуль скважинный базовый",
+            "subtitleEn": "Basic downhole module",
             "category": "autonomousCable",
             "description": "Комплексные исследования нефтедобывающих, нагнетательных и других скважин в кабельном и автономном режимах, в вертикальных и горизонтальных скважинах. Имеет стыковочные устройства для подключения дополнительных модулей.",
+            "descriptionEn": "Comprehensive logging of oil production, injection, and other wells in wireline and autonomous modes, including vertical and horizontal wells. Features docking connectors for attaching additional modules.",
             "specs": [
                 [
                     "Диаметр",
@@ -75,15 +86,52 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "38, 42 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 1350 mm"
+                ],
+                [
+                    "Pressure",
+                    "0–80 MPa"
+                ],
+                [
+                    "Temperature",
+                    "−5…+160 °C"
+                ],
+                [
+                    "Gamma radiation",
+                    "0–250 µR/h"
+                ],
+                [
+                    "Zenith angle",
+                    "0–180°"
+                ],
+                [
+                    "Logging speed",
+                    "up to 800 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomno-kabelnaya-apparatura/agis-kompleks/modul-skvazhinnyij-agis-b-38ak",
             "image": "agis-b-38ak.png"
         },
         {
             "id": "agis-shm-38ak",
             "name": "АГИС-ШМ-38АК",
+            "nameEn": "AGIS-ShM-38AK",
             "subtitle": "Модуль скважинный шумомер",
+            "subtitleEn": "Downhole noise logging module",
             "category": "autonomousCable",
             "description": "Регистрация в широком частотном диапазоне шумов от движения флюида: зоны работы коллектора, негерметичность колонны и НКТ, работающие интервалы перфорации, заколонные перетоки.",
+            "descriptionEn": "Broadband recording of fluid-flow noise: reservoir production intervals, casing and tubing leaks, active perforation intervals, and behind-casing crossflows.",
             "specs": [
                 [
                     "Диаметр",
@@ -114,15 +162,48 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "38, 42 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 853 mm"
+                ],
+                [
+                    "Frequency range",
+                    "100–51200 Hz"
+                ],
+                [
+                    "Resolution",
+                    "16 bits"
+                ],
+                [
+                    "Dynamic range",
+                    "90 dB"
+                ],
+                [
+                    "Logging speed",
+                    "up to 600 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomno-kabelnaya-apparatura/agis-kompleks/modul-skvazhinnyij-agis-shm-38ak",
             "image": "agis-shm-38ak.png"
         },
         {
             "id": "dsu-br",
             "name": "ДСУ-БР",
+            "nameEn": "DSU-BR",
             "subtitle": "Скважинный регистратор",
+            "subtitleEn": "Downhole recorder",
             "category": "autonomous",
             "description": "Регистрация и преобразование в цифровую форму сигналов от скважинной геофизической аппаратуры при каротаже по заданному сценарию.",
+            "descriptionEn": "Recording and digitizing signals from downhole geophysical tools during logging according to a predefined scenario.",
             "specs": [
                 [
                     "Диаметр",
@@ -145,15 +226,40 @@
                     "100, 120 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "42, 48 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 1006 mm"
+                ],
+                [
+                    "Recording time",
+                    "from 8 h"
+                ],
+                [
+                    "Battery cells",
+                    "from 4 pcs."
+                ],
+                [
+                    "Version (T / P)",
+                    "100, 120 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomnaya-apparatura/skvazhinnyij-registrator",
             "image": "dsu-br.png"
         },
         {
             "id": "agis-r1-38ak",
             "name": "АГИС-Р1-38АК",
+            "nameEn": "AGIS-R1-38AK",
             "subtitle": "Модуль скважинный расходомер",
+            "subtitleEn": "Downhole flowmeter module",
             "category": "autonomousCable",
             "description": "Измерение расходов воды, нефти и их смесей в скважине. Работает в составе АГИС-Б-38АК, проходной модуль.",
+            "descriptionEn": "Measurement of water, oil, and water-oil mixture flow rates in a well. Operates as part of the AGIS-B-38AK assembly; in-line module.",
             "specs": [
                 [
                     "Диаметр",
@@ -184,15 +290,48 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "38, 42 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 440 mm"
+                ],
+                [
+                    "Flow rate in 73 mm tubing",
+                    "1–20 m³/h"
+                ],
+                [
+                    "Flow rate in 150 mm pipe",
+                    "3.5–130 m³/h"
+                ],
+                [
+                    "Accuracy",
+                    "≤ 5 %"
+                ],
+                [
+                    "Logging speed",
+                    "up to 600 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomno-kabelnaya-apparatura/agis-kompleks/modul-skvazhinnyij-agis-r1-38ak",
             "image": "agis-r1-38ak.png"
         },
         {
             "id": "agis-r2-38ak",
             "name": "АГИС-Р2-38АК",
+            "nameEn": "AGIS-R2-38AK",
             "subtitle": "Модуль скважинный расходомер",
+            "subtitleEn": "Downhole flowmeter module",
             "category": "autonomousCable",
             "description": "Измерение расходов воды, нефти и их смесей в скважине и диаметра колонны. Работает в составе АГИС-Б-38АК, концевой модуль.",
+            "descriptionEn": "Measurement of water, oil, and water-oil mixture flow rates in a well and casing diameter. Operates as part of the AGIS-B-38AK assembly; terminal module.",
             "specs": [
                 [
                     "Диаметр",
@@ -223,15 +362,48 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "38, 42 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 809 mm"
+                ],
+                [
+                    "Flow rate in 130 mm casing",
+                    "3–60 m³/h"
+                ],
+                [
+                    "Sensitivity threshold",
+                    "≤ 0.6 m³/h"
+                ],
+                [
+                    "Casing diameter",
+                    "70–155 mm"
+                ],
+                [
+                    "Logging speed",
+                    "up to 600 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomno-kabelnaya-apparatura/agis-kompleks/modul-skvazhinnyij-agis-r2-38ak",
             "image": "agis-r2-38ak.png"
         },
         {
             "id": "agis-czm-100",
             "name": "АГИС-ЦМ-100",
+            "nameEn": "AGIS-CM-100",
             "subtitle": "Модуль скважинный цементомер",
+            "subtitleEn": "Downhole cement bond logging module",
             "category": "cable",
             "description": "Измерение плотности вещества в заколонном пространстве для контроля качества цементирования и толщины стенки труб обсадной колонны для контроля её технического состояния.",
+            "descriptionEn": "Measurement of material density in the annulus to monitor cementing quality and casing wall thickness to assess casing condition.",
             "specs": [
                 [
                     "Диаметр",
@@ -266,15 +438,52 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 100 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 3168 mm"
+                ],
+                [
+                    "Density channels",
+                    "6"
+                ],
+                [
+                    "Density",
+                    "1000–2000 kg/m³"
+                ],
+                [
+                    "Wall thickness",
+                    "5–12 mm"
+                ],
+                [
+                    "Well diameter",
+                    "146–148 mm"
+                ],
+                [
+                    "Logging speed",
+                    "400 / 800 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/kabelnaya-apparatura/kontrol-tex-sostoyaniya-i-oczenki-kachestva-czementirovaniya/kontrol-kachestva-czementirovaniya-skvazhin-radioaktivnyim-metodom/modul-skvazhinnyij-agis-czm-110",
             "image": "agis-czm-100.png"
         },
         {
             "id": "agis-czm-64",
             "name": "АГИС-ЦМ-64",
+            "nameEn": "AGIS-CM-64",
             "subtitle": "Модуль скважинный цементомер",
+            "subtitleEn": "Downhole cement bond logging module",
             "category": "cable",
             "description": "Измерение плотности вещества в заколонном пространстве для контроля качества цементирования и толщины стенки труб обсадной колонны для контроля её технического состояния.",
+            "descriptionEn": "Measurement of material density in the annulus to monitor cementing quality and casing wall thickness to assess casing condition.",
             "specs": [
                 [
                     "Диаметр",
@@ -309,15 +518,52 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 64 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 2833 mm"
+                ],
+                [
+                    "Density channels",
+                    "3"
+                ],
+                [
+                    "Density",
+                    "1000–2000 kg/m³"
+                ],
+                [
+                    "Wall thickness",
+                    "5–12 mm"
+                ],
+                [
+                    "Well diameter",
+                    "132–156 mm"
+                ],
+                [
+                    "Logging speed",
+                    "400 / 800 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/kabelnaya-apparatura/kontrol-tex-sostoyaniya-i-oczenki-kachestva-czementirovaniya/kontrol-kachestva-czementirovaniya-skvazhin-radioaktivnyim-metodom/modul-skvazhinnyij-agis-czm-64",
             "image": "agis-czm-64.png"
         },
         {
             "id": "agis-akt-73c",
             "name": "АГИС-АКТ-73Ц",
+            "nameEn": "AGIS-AKT-73C",
             "subtitle": "Прибор скважинный акустический",
+            "subtitleEn": "Downhole acoustic logging tool",
             "category": "cable",
             "description": "Оценка качества цементирования обсадных колонн акустическим методом в скважинах, заполненных буровым раствором, водонефтяной эмульсией или водой различной минерализации.",
+            "descriptionEn": "Assessment of casing cementing quality by the acoustic method in wells filled with drilling mud, oil-water emulsion, or water of various salinity.",
             "specs": [
                 [
                     "Диаметр",
@@ -352,15 +598,52 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 73 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 3490 mm"
+                ],
+                [
+                    "Casing diameter",
+                    "110–324 mm"
+                ],
+                [
+                    "Logging speed",
+                    "up to 1200 m/h"
+                ],
+                [
+                    "Sonde formula",
+                    "I1.0P1 0.5P2"
+                ],
+                [
+                    "Transmitter frequency",
+                    "18–25 kHz"
+                ],
+                [
+                    "Interval transit time ΔT",
+                    "300–600 µs/m"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/kabelnaya-apparatura/kontrol-tex-sostoyaniya-i-oczenki-kachestva-czementirovaniya/kontrol-kachestva-czementirovaniya-skvazhin-akusticheskim-metodom/pribor-skvazhinnyij-agis-akt-73cz",
             "image": "agis-akt-73c.png"
         },
         {
             "id": "agis-tlm-38ak",
             "name": "АГИС-ТЛМ-38АК",
+            "nameEn": "AGIS-TLM-38AK",
             "subtitle": "Модуль скважинный телеметрии",
+            "subtitleEn": "Downhole telemetry module",
             "category": "autonomousCable",
             "description": "Механическое и электрическое подключение связки модулей к трёхжильному или одножильному грузонесущему кабелю длиной до 7000 м. Работает в составе АГИС-Б-38АК.",
+            "descriptionEn": "Mechanical and electrical connection of the module string to a three-conductor or single-conductor logging cable up to 7000 m long. Operates as part of the AGIS-B-38AK assembly.",
             "specs": [
                 [
                     "Диаметр",
@@ -383,15 +666,40 @@
                     "120, 150 °C / 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "38, 42 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 450 mm"
+                ],
+                [
+                    "Cable length",
+                    "up to 7000 m"
+                ],
+                [
+                    "Logging speed",
+                    "up to 5000 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomno-kabelnaya-apparatura/agis-kompleks/modul-skvazhinnyij-agis-tlm-38ak",
             "image": "agis-tlm-38ak.png"
         },
         {
             "id": "agis-110p",
             "name": "АГИС-110П",
+            "nameEn": "AGIS-110P",
             "subtitle": "Прибор скважинный контроля перфорации",
+            "subtitleEn": "Downhole perforation monitoring tool",
             "category": "cable",
             "description": "Исследование нефтедобывающих, нагнетательных и других скважин с целью контроля зоны перфорации и привязки по глубинам интервалов перфорации.",
+            "descriptionEn": "Logging of oil production, injection, and other wells to monitor perforation intervals and correlate perforation depths.",
             "specs": [
                 [
                     "Диаметр",
@@ -422,15 +730,48 @@
                     "120, 150 °C / 60, 80 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 110 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 2173 mm"
+                ],
+                [
+                    "Temperature",
+                    "−10…+150 °C"
+                ],
+                [
+                    "Pressure",
+                    "0–80 MPa"
+                ],
+                [
+                    "Gamma radiation",
+                    "0–250 µR/h"
+                ],
+                [
+                    "Logging speed",
+                    "up to 1200 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/kabelnaya-apparatura/kontrol-za-razrabotkoj/kontrol-perforaczii/pribor-skvazhinnyij-agis-110p",
-            "image": ""
+            "image": "agis-110p.png"
         },
         {
             "id": "agis-42p",
             "name": "АГИС-42П",
+            "nameEn": "AGIS-42P",
             "subtitle": "Прибор скважинный контроля перфорации",
+            "subtitleEn": "Downhole perforation monitoring tool",
             "category": "cable",
             "description": "Контроль перфорации с активным локатором муфт по технологии МИД. Конструкция позволяет шаблонирование одновременно с замерами и крепление геофизического груза снизу.",
+            "descriptionEn": "Perforation monitoring with an active coupling locator using MID technology. The design allows gauging concurrently with measurements and attaching the geophysical weight below.",
             "specs": [
                 [
                     "Диаметр",
@@ -461,15 +802,48 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 42 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 2100 mm"
+                ],
+                [
+                    "Temperature",
+                    "−10…+150 °C"
+                ],
+                [
+                    "Pressure",
+                    "0–100 MPa"
+                ],
+                [
+                    "Gamma radiation",
+                    "0–250 µR/h"
+                ],
+                [
+                    "Logging speed",
+                    "up to 400 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/kabelnaya-apparatura/kontrol-za-razrabotkoj/kontrol-perforaczii/pribor-skvazhinnyij-agis-42p",
-            "image": ""
+            "image": "agis-42p.png"
         },
         {
             "id": "agis-m-mid-48ts",
             "name": "АГИС-М-МИД-48ТС",
+            "nameEn": "AGIS-M-MID-48TS",
             "subtitle": "Модуль скважинный магнитоимпульсный дефектоскоп",
+            "subtitleEn": "Downhole magnetic-pulse flaw detector module",
             "category": "cable",
             "description": "Дефектоскопия и толщинометрия НКТ, эксплуатационных и технических колонн (одиночных, двойных и тройных), выявление поперечных и продольных дефектов.",
+            "descriptionEn": "Flaw detection and wall-thickness measurement of tubing, production, and technical casing strings (single, double, and triple), detecting transverse and longitudinal defects.",
             "specs": [
                 [
                     "Диаметр",
@@ -500,15 +874,48 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 48 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 1678 mm"
+                ],
+                [
+                    "Pipe diameter",
+                    "73–340 mm"
+                ],
+                [
+                    "Total thickness of three pipes",
+                    "30 mm"
+                ],
+                [
+                    "Thickness measurement error",
+                    "0.5 / 1.0 / 1.5 mm"
+                ],
+                [
+                    "Logging speed",
+                    "up to 150 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/kabelnaya-apparatura/kontrol-za-razrabotkoj/agis-m-42ts-kompleks/modul-skvazhinnyij-agis-m-mid-48ts",
             "image": ""
         },
         {
             "id": "agis-m-akshm-44ts",
             "name": "АГИС-М-АКШМ-44ТС",
+            "nameEn": "AGIS-M-AKSHM-44TS",
             "subtitle": "Модуль скважинный акустический",
+            "subtitleEn": "Downhole acoustic logging module",
             "category": "cable",
             "description": "Двойной акустический спектральный шумомер: зоны работы коллектора, негерметичность колонн и НКТ, заколонные перетоки. В режиме акустического цементомера оценивает качество цементирования.",
+            "descriptionEn": "Dual-channel acoustic spectral noise logger: reservoir production intervals, casing and tubing leaks, behind-casing crossflows. In acoustic cement bond mode, assesses cementing quality.",
             "specs": [
                 [
                     "Диаметр",
@@ -539,15 +946,48 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 44 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 3482 mm"
+                ],
+                [
+                    "Noise logger channels",
+                    "2"
+                ],
+                [
+                    "Frequency range",
+                    "100–51200 Hz"
+                ],
+                [
+                    "Casing diameter",
+                    "89–250 mm"
+                ],
+                [
+                    "Logging speed",
+                    "600 (noise) / 1200 (cement bond) m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/kabelnaya-apparatura/kontrol-za-razrabotkoj/agis-m-42ts-kompleks/modul-skvazhinnyij-agis-m-akshm-44ts",
             "image": ""
         },
         {
             "id": "mid-2m",
             "name": "МИД-2М",
+            "nameEn": "MID-2M",
             "subtitle": "Дефектоскоп-толщиномер магнитоимпульсный",
+            "subtitleEn": "Magnetic-pulse flaw detector and wall-thickness gauge",
             "category": "autonomousCable",
             "description": "Одновременное обследование технического состояния НКТ, эксплуатационной и технической колонн в нагнетательных и добывающих скважинах. Дополнительно регистрирует давление, температуру и естественное гамма-излучение.",
+            "descriptionEn": "Simultaneous inspection of the technical condition of tubing, production, and technical casing strings in injection and production wells. Additionally records pressure, temperature, and natural gamma radiation.",
             "specs": [
                 [
                     "Диаметр",
@@ -582,15 +1022,52 @@
                     "до 25 ч"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "32 / 42 mm"
+                ],
+                [
+                    "Length with centralizers",
+                    "≤ 1950 / 2650 mm"
+                ],
+                [
+                    "Pipes inspected",
+                    "1–2"
+                ],
+                [
+                    "Pipe outer diameter",
+                    "up to 324 mm"
+                ],
+                [
+                    "Thickness measurement error",
+                    "±0.25 mm"
+                ],
+                [
+                    "Temperature",
+                    "0…150 °C"
+                ],
+                [
+                    "Pressure",
+                    "60 (80, 100) MPa"
+                ],
+                [
+                    "Autonomous recording",
+                    "up to 25 h"
+                ]
+            ],
             "url": "https://sanema64.ru/production?product_id=mid_nm",
-            "image": ""
+            "image": "mid-2m.png"
         },
         {
             "id": "dsu",
             "name": "ДСУ",
+            "nameEn": "DSU",
             "subtitle": "Дальномер скважинный ультразвуковой",
+            "subtitleEn": "Ultrasonic downhole range finder",
             "category": "autonomousCable",
             "description": "Измерение подземных полостей, заполненных жидкими средами (вода, рассолы, конденсат), для расчёта их вместимости с обработкой и регистрацией результатов на ПЭВМ.",
+            "descriptionEn": "Measurement of underground cavities filled with liquid media (water, brines, condensate) to calculate their capacity, with processing and recording of results on a PC.",
             "specs": [
                 [
                     "Диаметр",
@@ -621,15 +1098,48 @@
                     "80 °C / 35 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 48 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 2620 mm"
+                ],
+                [
+                    "Range",
+                    "0.5–160 m"
+                ],
+                [
+                    "Range error",
+                    "±2 %"
+                ],
+                [
+                    "Zenith angle",
+                    "0–180°"
+                ],
+                [
+                    "Autonomous recording",
+                    "up to 24 h"
+                ],
+                [
+                    "Version (T / P)",
+                    "80 °C / 35 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomno-kabelnaya-apparatura/dalnomer-skvazhinnyij-ultrazvukovoj",
-            "image": ""
+            "image": "dsu.png"
         },
         {
             "id": "mid-1m-vltd",
             "name": "МИД-1М-ВлТД-ГК",
+            "nameEn": "MID-1M-VlTD-GK",
             "subtitle": "Комплексный автономный прибор газодинамики",
+            "subtitleEn": "Integrated autonomous gas-dynamics tool",
             "category": "autonomous",
             "description": "Регистрация газодинамических параметров газовых скважин с привязкой к муфтовым соединениям НКТ или эксплуатационной колонны, в том числе из немагнитных сплавов.",
+            "descriptionEn": "Recording of gas-dynamic parameters of gas wells with correlation to tubing or casing couplings, including those made of non-magnetic alloys.",
             "specs": [
                 [
                     "Диаметр",
@@ -664,15 +1174,52 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 42 mm"
+                ],
+                [
+                    "Length without centralizers",
+                    "≤ 2210 mm"
+                ],
+                [
+                    "Strings inspected",
+                    "2"
+                ],
+                [
+                    "Moisture content",
+                    "0–100 %"
+                ],
+                [
+                    "Gamma radiation",
+                    "0–250 µR/h"
+                ],
+                [
+                    "Recording time",
+                    "up to 24 h"
+                ],
+                [
+                    "Logging speed",
+                    "up to 300 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomnaya-apparatura/magnitnoimpulsnyij-defektoskop",
             "image": ""
         },
         {
             "id": "mid-mta",
             "name": "МИД-МТА",
+            "nameEn": "MID-MTA",
             "subtitle": "Манометр-термометр скважинный",
+            "subtitleEn": "Downhole pressure and temperature gauge",
             "category": "autonomous",
             "description": "Регистрация давления и температуры, а с локатором муфт — муфтовых соединений и зон перфорации в нефтяных и газовых скважинах. Спускается на трубах или проволоке, может оставаться в скважине до 90 суток и более.",
+            "descriptionEn": "Recording of pressure and temperature, and, with a coupling locator, couplings and perforation intervals in oil and gas wells. Run on tubing or wireline; can remain in the well for 90 days or more.",
             "specs": [
                 [
                     "Диаметр",
@@ -699,15 +1246,44 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "22–42 mm"
+                ],
+                [
+                    "Length",
+                    "from 350 mm"
+                ],
+                [
+                    "Pressure",
+                    "0–100 MPa"
+                ],
+                [
+                    "Temperature",
+                    "−5…+150 °C"
+                ],
+                [
+                    "Recording time (5 s period)",
+                    "up to 1420 h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomnaya-apparatura/manometryi-termometryi-skvazhinnyie",
-            "image": ""
+            "image": "mid-mta.png"
         },
         {
             "id": "mid-1m-gak",
             "name": "МИД-1М-ГАК",
+            "nameEn": "MID-1M-GAK",
             "subtitle": "Модуль скважинный геоакустический",
+            "subtitleEn": "Downhole geoacoustic module",
             "category": "autonomous",
             "description": "Геоакустический каротаж: измерение трёх составляющих вектора ускорения от динамических процессов в скважине, движения флюида, нефти, газа и воды. Запись в память на стоянках.",
+            "descriptionEn": "Geoacoustic logging: measurement of three acceleration vector components from dynamic processes in the well, including fluid, oil, gas, and water movement. Memory recording at stationary stations.",
             "specs": [
                 [
                     "Диаметр",
@@ -738,15 +1314,48 @@
                     "120, 150 °C / 60, 80, 100 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 42 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 1260 mm"
+                ],
+                [
+                    "Vibration sensors",
+                    "4"
+                ],
+                [
+                    "Frequency range",
+                    "100–5000 Hz"
+                ],
+                [
+                    "Recording time",
+                    "up to 20 h"
+                ],
+                [
+                    "Logging speed",
+                    "up to 600 m/h"
+                ],
+                [
+                    "Version (T / P)",
+                    "120, 150 °C / 60, 80, 100 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomnaya-apparatura/geoakustika",
             "image": "mid-1m-gak.png"
         },
         {
             "id": "kvs-a",
             "name": "КВС-А",
+            "nameEn": "KVS-A",
             "subtitle": "Прибор скважинный автономный",
+            "subtitleEn": "Autonomous downhole tool",
             "category": "autonomous",
             "description": "Измерение кажущегося сопротивления, потенциала самопроизвольной поляризации, гамма-излучения и температуры по стволу скважины для поиска продуктивного водоносного горизонта при бурении водяных скважин.",
+            "descriptionEn": "Measurement of apparent resistivity, spontaneous polarization potential, gamma radiation, and temperature along the borehole to identify a productive water-bearing horizon when drilling water wells.",
             "specs": [
                 [
                     "Диаметр",
@@ -777,15 +1386,48 @@
                     "60 °C / 5 МПа"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Diameter",
+                    "≤ 60 mm"
+                ],
+                [
+                    "Length",
+                    "≤ 2600 mm"
+                ],
+                [
+                    "Well diameter",
+                    "110–350 mm"
+                ],
+                [
+                    "Resistivity",
+                    "0.2–2000 Ω·m"
+                ],
+                [
+                    "Temperature",
+                    "0…+60 °C"
+                ],
+                [
+                    "Recording time",
+                    "up to 8 h"
+                ],
+                [
+                    "Version (T / P)",
+                    "60 °C / 5 MPa"
+                ]
+            ],
             "url": "https://sanema64.com/products/skvazhinnaya-apparatura/avtonomnaya-apparatura/kst-gk",
-            "image": ""
+            "image": "kvs-a.png"
         },
         {
             "id": "mkgn",
             "name": "МКГН",
+            "nameEn": "MKGN",
             "subtitle": "Система контроля глубины, скорости и натяжения",
+            "subtitleEn": "Depth, speed, and tension monitoring system",
             "category": "surface",
             "description": "Визуальный контроль и запись в энергонезависимую память глубины, скорости и натяжения троса при спускоподъёмных работах на скважинах. Запись с интервалом 1 с.",
+            "descriptionEn": "Visual monitoring and non-volatile memory recording of depth, speed, and wireline tension during well tripping operations. Recording interval: 1 s.",
             "specs": [
                 [
                     "Глубина",
@@ -816,15 +1458,48 @@
                     "0…70 °C"
                 ]
             ],
+            "specsEn": [
+                [
+                    "Depth",
+                    "−9999.99…9999.99 m"
+                ],
+                [
+                    "Depth step",
+                    "0.01 m"
+                ],
+                [
+                    "Speed",
+                    "0–9999 m/h"
+                ],
+                [
+                    "Tension",
+                    "0–1200 kg"
+                ],
+                [
+                    "Recording time",
+                    "up to 290 h"
+                ],
+                [
+                    "Power supply",
+                    "9–36 V"
+                ],
+                [
+                    "Operating temperature",
+                    "0…70 °C"
+                ]
+            ],
             "url": "https://sanema64.com/products/nazemnaya-apparatura/sistema-kontrolya-glubinyi,-skorosti-spuska-i-natyazheniya",
-            "image": ""
+            "image": "mkgn.png"
         },
         {
             "id": "rda",
             "name": "РДА",
+            "nameEn": "RDA",
             "subtitle": "Регистратор давления автономный",
+            "subtitleEn": "Autonomous pressure recorder",
             "category": "surface",
             "description": "Измерение и регистрация давления и температуры в автономном режиме на устье скважины и в системах автоматического контроля. Для взрывоопасных зон, степень защиты IP67.",
+            "descriptionEn": "Autonomous measurement and recording of pressure and temperature at the wellhead and in automated monitoring systems. For hazardous areas, IP67 ingress protection.",
             "specs": [
                 [
                     "Давление",
@@ -844,6 +1519,28 @@
                 ],
                 [
                     "Степень защиты",
+                    "IP67"
+                ]
+            ],
+            "specsEn": [
+                [
+                    "Pressure",
+                    "0–100 MPa"
+                ],
+                [
+                    "Pressure error",
+                    "±0.1 MPa"
+                ],
+                [
+                    "Temperature",
+                    "−5…+150 °C"
+                ],
+                [
+                    "Recording time (5 s period)",
+                    "up to 1420 h"
+                ],
+                [
+                    "Ingress protection",
                     "IP67"
                 ]
             ],
