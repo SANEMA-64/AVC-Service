@@ -3,353 +3,353 @@
     "modules": [
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Drivers/Developer/2.0.1/Developer.dll",
+                    "file": "modules/Drivers/Developer/2.0.2/Developer.dll",
                     "path": "plugins/devices/Developer.dll",
-                    "sha256": "683d8e0a3f60f783ec71cd06e69fb88adbe4698ea4c025752026e39f6c3ff342",
-                    "size": 9940480
+                    "sha256": "de004e9fa9a18bef4aecfb55eb6b030f3a02e057519a99a8ea6b2cbd9e452b83",
+                    "size": 9906176
                 }
             ],
             "id": "Developer",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Developer",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "driver",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Drivers/MBTT_4/2.0.1/MBTT_4.dll",
+                    "file": "modules/Drivers/MBTT_4/2.0.2/MBTT_4.dll",
                     "path": "plugins/devices/MBTT_4.dll",
-                    "sha256": "b9f85b97994a342b3ef7737913e12142d68040fc4526b1ba374c8f5566413eb5",
-                    "size": 9576448
+                    "sha256": "9093be40024ce0a8c61525cdd35bf8bf3065c8b1e5c7291d9f1bbb8aba54c11c",
+                    "size": 9597440
                 }
             ],
             "id": "MBTT-4",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Драйвер МБТТ-4",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "driver",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Drivers/MID_1M/2.0.1/MID_1M.dll",
+                    "file": "modules/Drivers/MID_1M/2.0.2/MID_1M.dll",
                     "path": "plugins/devices/MID_1M.dll",
-                    "sha256": "2a43bd3fb8881a0787b9b7e853f42081bfcd6df6685e94fd3fda54b076af845e",
-                    "size": 13221888
+                    "sha256": "13f004bea6cd6a4dd0d2d7e07fab1262e208faae71d97b87b00a6b87215df873",
+                    "size": 13239296
                 }
             ],
             "id": "MID-1M",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Драйвер MID-1M",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "driver",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Drivers/MID_2M/2.0.1/MID_2M.dll",
+                    "file": "modules/Drivers/MID_2M/2.0.2/MID_2M.dll",
                     "path": "plugins/devices/MID_2M.dll",
-                    "sha256": "adf61dec8ffe4595d05f97e8d940bfd70ccdb658e08da5ef04b38f90126f0035",
-                    "size": 13522944
+                    "sha256": "1258e09aea671b773c657290723805c97ce7bf4e5d303b89b848e499337243ff",
+                    "size": 13564416
                 }
             ],
             "id": "MID-2M",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Драйвер MID-2M",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "driver",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Drivers/TestGraph/2.0.1/TestGraph.dll",
+                    "file": "modules/Drivers/TestGraph/2.0.2/TestGraph.dll",
                     "path": "plugins/devices/TestGraph.dll",
-                    "sha256": "3b9deff0e1543860e3ef6929cae2df159a15ad42eb9f0091c3a915dfcfabd232",
-                    "size": 10013184
+                    "sha256": "2e03b8ecc80e8c515e7a5f4d068e2027ca352119b55d19e58c48a7c508644ebc",
+                    "size": 9977344
                 }
             ],
             "id": "TestGraph",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "TestGraph",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "driver",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Files/FileLAS/2.0.1/FileLAS.dll",
+                    "file": "modules/Files/FileLAS/2.0.2/FileLAS.dll",
                     "path": "plugins/file_formats/FileLAS.dll",
-                    "sha256": "16201a49935454cc2e3c6c9e4f47b907e433320170e5515a8d4b1133aed25cf0",
+                    "sha256": "ed2124e10806ddda4cbf37a3298b4568d149b2b702152fc39a95c89402284a84",
                     "size": 715776
                 }
             ],
             "id": "LAS",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Формат LAS",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "fileFormat",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Extensions/DecayCurveView/2.0.1/DecayCurveView.dll",
+                    "file": "modules/Extensions/DecayCurveView/2.0.2/DecayCurveView.dll",
                     "path": "plugins/extensions/DecayCurveView.dll",
-                    "sha256": "e7b89f643e8b6d4477a7c4f25f531304058b1f6ae41d65fb46ded560d31f6610",
-                    "size": 883200
+                    "sha256": "7c815035be96bd44b160a1b046a261e6793be7bb65a79e64c7086a108f95b2b0",
+                    "size": 896000
                 }
             ],
             "id": "DecayCurveView",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Кривые распада",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "extension",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/DepthTie.dll",
+                    "file": "modules/Extensions/DepthTie/2.0.2/DepthTie.dll",
                     "path": "plugins/extensions/DepthTie.dll",
-                    "sha256": "e0a014b9d913b9455b8c91b2adb5e424196ffae81fed29c71e9c6863ff7dd4f4",
+                    "sha256": "48e1f2e7a4a0c906daa1fc3c96d9de912843e13edb92f17e7daf5de57511556e",
                     "size": 888832
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/000_SKK-Tehno-310.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/000_SKK-Tehno-310.js",
                     "path": "plugins/extensions/depth_converters/000_SKK-Tehno-310.js",
                     "sha256": "f460d9fe7cbe81166e5cac190d7fcfaebc6d231df02531d88ef6d68f2691893a",
                     "size": 2842
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/Alend.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/Alend.js",
                     "path": "plugins/extensions/depth_converters/Alend.js",
                     "sha256": "197784bf9752789d171dcaefe860579fa06ad668e9a24c01cfdccaf4aa43f9e9",
                     "size": 5058
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/Astrachan_MID_1M_Depth.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/Astrachan_MID_1M_Depth.js",
                     "path": "plugins/extensions/depth_converters/Astrachan_MID_1M_Depth.js",
                     "sha256": "bd6ad3f3a11d4bfaa795b33a6b46beaa6db3256c0ebace84e837412c27fdd2e6",
                     "size": 3730
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/Belarus_Depth_ID1.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/Belarus_Depth_ID1.js",
                     "path": "plugins/extensions/depth_converters/Belarus_Depth_ID1.js",
                     "sha256": "23c35ba86929281da08881c0574e730974402fbb44f2125799e06b19c3be223a",
                     "size": 2332
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/CKK-Tehno-305.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/CKK-Tehno-305.js",
                     "path": "plugins/extensions/depth_converters/CKK-Tehno-305.js",
                     "sha256": "cd355e5ef2d5eaff08fc0e037a15432383d53261c0b38641d99851eef1cb6a03",
                     "size": 2701
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/CPC-7.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/CPC-7.js",
                     "path": "plugins/extensions/depth_converters/CPC-7.js",
                     "sha256": "0978ad2a536d09e2c9b2beee614ae0abac43308a8473df9a0245b9d5b958c153",
                     "size": 3366
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/MID-2M-AD_TimeDepth.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/MID-2M-AD_TimeDepth.js",
                     "path": "plugins/extensions/depth_converters/MID-2M-AD_TimeDepth.js",
                     "sha256": "030d6633a254b48feed5777f2d2ab7995e655b668227b8e4b91b1d9b8f327b87",
                     "size": 4792
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/Oman.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/Oman.js",
                     "path": "plugins/extensions/depth_converters/Oman.js",
                     "sha256": "29270c49c06f88779b9fe5344b8d756c9689494da328219aeeb3c5c1abebf05a",
                     "size": 2003
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/Oman_for_gst.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/Oman_for_gst.js",
                     "path": "plugins/extensions/depth_converters/Oman_for_gst.js",
                     "sha256": "9fb1b291a1fd513b5d0671d6bc56dbb9fa4aa12e0231a75df63fde433bdcad7e",
                     "size": 2826
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/Oman_OB76.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/Oman_OB76.js",
                     "path": "plugins/extensions/depth_converters/Oman_OB76.js",
                     "sha256": "5a3b01e43e7f62863baa83c670e2af48d60b3451e04ce37448f086035a727d71",
                     "size": 2740
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/Simple_gst.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/Simple_gst.js",
                     "path": "plugins/extensions/depth_converters/Simple_gst.js",
                     "sha256": "9714aa381ed65b2adf03afc6011d2fcc90db8a358870b2bac9221c9a2c4dc4a5",
                     "size": 3049
                 },
                 {
-                    "file": "modules/Extensions/DepthTie/2.0.1/depth_converters/SKK-Tehno-310.js",
+                    "file": "modules/Extensions/DepthTie/2.0.2/depth_converters/SKK-Tehno-310.js",
                     "path": "plugins/extensions/depth_converters/SKK-Tehno-310.js",
                     "sha256": "fc37363f3b84c43b949f7c5eb92a0d3236cd58cba4e6d0a0c1e80df13bf9f607",
                     "size": 2802
                 }
             ],
             "id": "DepthTie",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Привязка по глубине",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "extension",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Extensions/Filtration/2.0.1/Filtration.dll",
+                    "file": "modules/Extensions/Filtration/2.0.2/Filtration.dll",
                     "path": "plugins/extensions/Filtration.dll",
-                    "sha256": "c0d724e01fd162dc26d45b56cb50b75039f5f0e2b7a7811c4593819e794cd3e8",
+                    "sha256": "937bcf7218dc8b0470c0b325b8dcf9e593b4eb6ab76b1f57ffabbe5e7ddc8e4c",
                     "size": 875008
                 }
             ],
             "id": "Filtration",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Фильтрация",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "extension",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Calibrations/Accelerometer/2.0.1/Accelerometer.dll",
+                    "file": "modules/Calibrations/Accelerometer/2.0.2/Accelerometer.dll",
                     "path": "plugins/calibrations/Accelerometer.dll",
-                    "sha256": "ad55234a1fd6442c4e095fb6bb5eda8b649c358450279e39a930e5611ca6d93e",
-                    "size": 482304
+                    "sha256": "0864b9c44e1c31b9161870b58a752255885ac5f6b69a2cd0e5faa7b93d45d0e3",
+                    "size": 490496
                 }
             ],
             "id": "Accelerometer",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Калибровка акселерометра",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "calibration",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Calibrations/ExternalTemperature/2.0.1/ExternalTemperature.dll",
+                    "file": "modules/Calibrations/ExternalTemperature/2.0.2/ExternalTemperature.dll",
                     "path": "plugins/calibrations/ExternalTemperature.dll",
-                    "sha256": "1064e0d61241ddbdff7f5932757521b332a4963dbf7b94907b8a81e6f23b4be6",
-                    "size": 465408
+                    "sha256": "08493d5869e092493e912ab53d3a680b1fae39347538e68a1503accf2bc927a6",
+                    "size": 480256
                 }
             ],
             "id": "ExternalTemperature",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Калибровка внешней температуры",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "calibration",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Calibrations/GammaRay/2.0.1/GammaRay.dll",
+                    "file": "modules/Calibrations/GammaRay/2.0.2/GammaRay.dll",
                     "path": "plugins/calibrations/GammaRay.dll",
-                    "sha256": "497cbdcca03659c79703058d93d9a28d46e01ce2026c67d17a1bba63367531b8",
-                    "size": 450560
+                    "sha256": "6d47d7a09e1cdc8301e59d9eed3e8b649019e13336849e8d1ecc0a4ac3d71ae3",
+                    "size": 473600
                 }
             ],
             "id": "GammaRay",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Калибровка ГК",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "calibration",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Calibrations/Moisture/2.0.1/Moisture.dll",
+                    "file": "modules/Calibrations/Moisture/2.0.2/Moisture.dll",
                     "path": "plugins/calibrations/Moisture.dll",
-                    "sha256": "fea18e90ac1558116243b4f76fe0df0b574b2413b5046d45c4e143a33c84f3d8",
-                    "size": 464896
+                    "sha256": "b89aadaa108cb213849f12cd70986529f80984fdfd4d0f7dfa891726a69a1653",
+                    "size": 478208
                 }
             ],
             "id": "Moisture",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Калибровка влажности",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "calibration",
-            "version": "2.0.1"
+            "version": "2.0.2"
         },
         {
             "changes": [
-                "Адаптирован под новую программу"
+                "Исправлены ошибки"
             ],
             "files": [
                 {
-                    "file": "modules/Calibrations/Pressure/2.0.1/Pressure.dll",
+                    "file": "modules/Calibrations/Pressure/2.0.2/Pressure.dll",
                     "path": "plugins/calibrations/Pressure.dll",
-                    "sha256": "3c9779c02e446bdbcd7613b4fc45e68a8ab9d739897862b585190fdc837cde00",
-                    "size": 546304
+                    "sha256": "580436d1e4f77ce38a19a01c8e8f3369bd6f19cdbb78b888fa8ce11b3e62c1f5",
+                    "size": 561152
                 }
             ],
             "id": "Pressure",
-            "minProgramVersion": "26.0.0",
+            "minProgramVersion": "26.0.1",
             "name": "Калибровка давления",
-            "releaseDate": "2026-12-19",
+            "releaseDate": "2026-12-25",
             "type": "calibration",
-            "version": "2.0.1"
+            "version": "2.0.2"
         }
     ],
     "program": {
         "changes": [
-            "Новая версия программы"
+            "Исправлены ошибки"
         ],
         "installer": {
-            "sha256": "606d9623f7082373d67446a27c0a675653e9b8b6aece6def79347444317d9f1f",
-            "size": 94769351,
-            "url": "https://github.com/SANEMA-64/AVC-Service/releases/download/v26.0.0/setup_AGIS_View_Complex_v26.0.0.exe"
+            "sha256": "13645efbbc24daf4053bcf44d02075d4b1272ae1c3779bfcd6f6da03c7a958d4",
+            "size": 94776666,
+            "url": "https://github.com/SANEMA-64/AVC-Service/releases/download/v26.0.1/setup_AGIS_View_Complex_v26.0.1.exe"
         },
-        "releaseDate": "2026-12-19",
-        "version": "26.0.0"
+        "releaseDate": "2026-12-25",
+        "version": "26.0.1"
     }
 }
